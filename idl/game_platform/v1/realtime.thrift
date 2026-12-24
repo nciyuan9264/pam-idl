@@ -18,6 +18,7 @@ include "forsale.thrift"
 include "hive.thrift"
 include "onitama.thrift"
 include "cantstop.thrift"
+include "azul.thrift"
 
 struct MatchReadyPayload {
   1: required bool ready,
@@ -63,6 +64,7 @@ union ClientCommandPayload {
   14: hive.HiveCommandPayload hive,
   15: onitama.OnitamaCommandPayload onitama,
   16: cantstop.CantStopCommandPayload cantstop,
+  17: azul.AzulCommandPayload azul,
 }
 
 struct ClientCommand {
@@ -109,6 +111,7 @@ union RoomView {
   13: hive.HiveRoomView hive,
   14: onitama.OnitamaRoomView onitama,
   15: cantstop.CantStopRoomView cantstop,
+  16: azul.AzulRoomView azul,
 }
 
 struct RoomSync {
