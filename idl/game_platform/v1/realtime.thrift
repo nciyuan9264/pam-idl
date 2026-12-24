@@ -1,6 +1,7 @@
 namespace go pam.game.platform.v1
 namespace js pam.game.platform.v1
 
+include "sevenwonders.thrift"
 include "types.thrift"
 include "room.thrift"
 include "acquire.thrift"
@@ -69,6 +70,7 @@ union ClientCommandPayload {
   17: azul.AzulCommandPayload azul,
   18: catan.CatanCommandPayload catan,
   20: tickettoride.TicketToRideCommandPayload tickettoride,
+  21: sevenwonders.SevenWondersCommandPayload sevenwonders,
 }
 
 struct ClientCommand {
@@ -118,6 +120,7 @@ union RoomView {
   16: azul.AzulRoomView azul,
   17: catan.CatanRoomView catan,
   19: tickettoride.TicketToRideRoomView tickettoride,
+  20: sevenwonders.SevenWondersRoomView sevenwonders,
 }
 
 struct RoomSync {
