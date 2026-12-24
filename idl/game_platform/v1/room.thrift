@@ -122,6 +122,11 @@ struct CatanRoomMetrics {
   2: required i32 progressTotal,
 }
 
+struct CarcassonneRoomMetrics {
+  1: required i32 progressCurrent,
+  2: required i32 progressTotal,
+}
+
 union RoomMetrics {
   1: AcquireRoomMetrics acquire,
   2: DavinciRoomMetrics davinci,
@@ -143,6 +148,7 @@ union RoomMetrics {
   19: TicketToRideRoomMetrics tickettoride,
   20: SevenWondersRoomMetrics sevenwonders,
   30: YahtzeeRoomMetrics yahtzee,
+  31: CarcassonneRoomMetrics carcassonne,
 }
 
 struct RoomInfo {
