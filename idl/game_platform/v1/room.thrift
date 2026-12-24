@@ -105,6 +105,12 @@ struct CantStopRoomMetrics {
   4: required i32 progressTotal,
 }
 
+// Azul has no fixed round total. Zero progress omits an unbounded progress bar.
+struct AzulRoomMetrics {
+  1: required i32 progressCurrent,
+  2: required i32 progressTotal,
+}
+
 union RoomMetrics {
   1: AcquireRoomMetrics acquire,
   2: DavinciRoomMetrics davinci,
@@ -121,6 +127,7 @@ union RoomMetrics {
   13: HiveRoomMetrics hive,
   14: OnitamaRoomMetrics onitama,
   15: CantStopRoomMetrics cantstop,
+  16: AzulRoomMetrics azul,
 }
 
 struct RoomInfo {
