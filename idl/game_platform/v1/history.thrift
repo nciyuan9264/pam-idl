@@ -3,6 +3,7 @@ namespace js pam.game.platform.v1
 
 include "sevenwonders.thrift"
 include "types.thrift"
+include "yahtzee.thrift"
 include "acquire.thrift"
 include "splendor.thrift"
 include "yinsh.thrift"
@@ -165,6 +166,7 @@ union ReplaySnapshot {
   15: catan.CatanReplaySnapshot catan,
   17: tickettoride.TicketToRideReplaySnapshot tickettoride,
   18: sevenwonders.SevenWondersReplaySnapshot sevenwonders,
+  30: yahtzee.YahtzeeReplaySnapshot yahtzee,
 }
 
 struct ListHistoryGamesReq {
