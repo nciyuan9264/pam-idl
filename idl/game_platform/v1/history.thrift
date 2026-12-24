@@ -1,6 +1,7 @@
 namespace go pam.game.platform.v1
 namespace js pam.game.platform.v1
 
+include "sevenwonders.thrift"
 include "types.thrift"
 include "acquire.thrift"
 include "splendor.thrift"
@@ -163,6 +164,7 @@ union ReplaySnapshot {
   14: azul.AzulReplaySnapshot azul,
   15: catan.CatanReplaySnapshot catan,
   17: tickettoride.TicketToRideReplaySnapshot tickettoride,
+  18: sevenwonders.SevenWondersReplaySnapshot sevenwonders,
 }
 
 struct ListHistoryGamesReq {

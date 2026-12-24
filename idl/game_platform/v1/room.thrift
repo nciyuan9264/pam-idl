@@ -141,6 +141,7 @@ union RoomMetrics {
   16: AzulRoomMetrics azul,
   17: CatanRoomMetrics catan,
   19: TicketToRideRoomMetrics tickettoride,
+  20: SevenWondersRoomMetrics sevenwonders,
 }
 
 struct RoomInfo {
@@ -219,4 +220,9 @@ struct StartNextMatchResp {
   1: required i32 status_code,
   2: required string message,
   3: required StartNextMatchData data,
+}
+
+struct SevenWondersRoomMetrics {
+  1: required i32 progressCurrent,
+  2: required i32 progressTotal,
 }
