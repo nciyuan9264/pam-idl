@@ -3,6 +3,7 @@ namespace js pam.game.platform.v1
 
 include "sevenwonders.thrift"
 include "types.thrift"
+include "yahtzee.thrift"
 include "room.thrift"
 include "acquire.thrift"
 include "davinci.thrift"
@@ -71,6 +72,7 @@ union ClientCommandPayload {
   18: catan.CatanCommandPayload catan,
   20: tickettoride.TicketToRideCommandPayload tickettoride,
   21: sevenwonders.SevenWondersCommandPayload sevenwonders,
+  30: yahtzee.YahtzeeCommandPayload yahtzee,
 }
 
 struct ClientCommand {
@@ -121,6 +123,7 @@ union RoomView {
   17: catan.CatanRoomView catan,
   19: tickettoride.TicketToRideRoomView tickettoride,
   20: sevenwonders.SevenWondersRoomView sevenwonders,
+  30: yahtzee.YahtzeeRoomView yahtzee,
 }
 
 struct RoomSync {

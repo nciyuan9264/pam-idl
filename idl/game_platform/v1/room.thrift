@@ -142,6 +142,7 @@ union RoomMetrics {
   17: CatanRoomMetrics catan,
   19: TicketToRideRoomMetrics tickettoride,
   20: SevenWondersRoomMetrics sevenwonders,
+  30: YahtzeeRoomMetrics yahtzee,
 }
 
 struct RoomInfo {
@@ -223,6 +224,11 @@ struct StartNextMatchResp {
 }
 
 struct SevenWondersRoomMetrics {
+  1: required i32 progressCurrent,
+  2: required i32 progressTotal,
+}
+
+struct YahtzeeRoomMetrics {
   1: required i32 progressCurrent,
   2: required i32 progressTotal,
 }
