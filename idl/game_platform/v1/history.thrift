@@ -19,6 +19,7 @@ include "onitama.thrift"
 include "cantstop.thrift"
 include "azul.thrift"
 include "catan.thrift"
+include "carcassonne.thrift"
 include "tickettoride.thrift"
 
 struct HistoryGamePlayer {
@@ -167,6 +168,7 @@ union ReplaySnapshot {
   17: tickettoride.TicketToRideReplaySnapshot tickettoride,
   18: sevenwonders.SevenWondersReplaySnapshot sevenwonders,
   30: yahtzee.YahtzeeReplaySnapshot yahtzee,
+  31: carcassonne.CarcassonneReplaySnapshot carcassonne,
 }
 
 struct ListHistoryGamesReq {

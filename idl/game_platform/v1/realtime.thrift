@@ -22,6 +22,7 @@ include "onitama.thrift"
 include "cantstop.thrift"
 include "azul.thrift"
 include "catan.thrift"
+include "carcassonne.thrift"
 include "tickettoride.thrift"
 
 struct MatchReadyPayload {
@@ -73,6 +74,7 @@ union ClientCommandPayload {
   20: tickettoride.TicketToRideCommandPayload tickettoride,
   21: sevenwonders.SevenWondersCommandPayload sevenwonders,
   30: yahtzee.YahtzeeCommandPayload yahtzee,
+  31: carcassonne.CarcassonneCommandPayload carcassonne,
 }
 
 struct ClientCommand {
@@ -124,6 +126,7 @@ union RoomView {
   19: tickettoride.TicketToRideRoomView tickettoride,
   20: sevenwonders.SevenWondersRoomView sevenwonders,
   30: yahtzee.YahtzeeRoomView yahtzee,
+  31: carcassonne.CarcassonneRoomView carcassonne,
 }
 
 struct RoomSync {
