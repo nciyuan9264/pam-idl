@@ -20,6 +20,7 @@ include "onitama.thrift"
 include "cantstop.thrift"
 include "azul.thrift"
 include "catan.thrift"
+include "tickettoride.thrift"
 
 struct MatchReadyPayload {
   1: required bool ready,
@@ -67,6 +68,7 @@ union ClientCommandPayload {
   16: cantstop.CantStopCommandPayload cantstop,
   17: azul.AzulCommandPayload azul,
   18: catan.CatanCommandPayload catan,
+  20: tickettoride.TicketToRideCommandPayload tickettoride,
 }
 
 struct ClientCommand {
@@ -115,6 +117,7 @@ union RoomView {
   15: cantstop.CantStopRoomView cantstop,
   16: azul.AzulRoomView azul,
   17: catan.CatanRoomView catan,
+  19: tickettoride.TicketToRideRoomView tickettoride,
 }
 
 struct RoomSync {

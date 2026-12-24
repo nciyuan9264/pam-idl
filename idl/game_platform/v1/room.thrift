@@ -112,6 +112,11 @@ struct AzulRoomMetrics {
 }
 
 // Catan has no fixed turn total; the required metrics union carries zero progress.
+struct TicketToRideRoomMetrics {
+  1: required i32 progressCurrent,
+  2: required i32 progressTotal,
+}
+
 struct CatanRoomMetrics {
   1: required i32 progressCurrent,
   2: required i32 progressTotal,
@@ -135,6 +140,7 @@ union RoomMetrics {
   15: CantStopRoomMetrics cantstop,
   16: AzulRoomMetrics azul,
   17: CatanRoomMetrics catan,
+  19: TicketToRideRoomMetrics tickettoride,
 }
 
 struct RoomInfo {
