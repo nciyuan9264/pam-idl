@@ -16,6 +16,7 @@ include "hive.thrift"
 include "onitama.thrift"
 include "cantstop.thrift"
 include "azul.thrift"
+include "catan.thrift"
 
 struct HistoryGamePlayer {
   1: required i64 id (api.js_conv = "true"),
@@ -159,6 +160,7 @@ union ReplaySnapshot {
   12: onitama.OnitamaReplaySnapshot onitama,
   13: cantstop.CantStopReplaySnapshot cantstop,
   14: azul.AzulReplaySnapshot azul,
+  15: catan.CatanReplaySnapshot catan,
 }
 
 struct ListHistoryGamesReq {

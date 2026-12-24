@@ -105,8 +105,14 @@ struct CantStopRoomMetrics {
   4: required i32 progressTotal,
 }
 
-// Azul has no fixed round total. Zero progress omits an unbounded progress bar.
+// Azul has no fixed round total. Keep zero progress rather than invent a bound.
 struct AzulRoomMetrics {
+  1: required i32 progressCurrent,
+  2: required i32 progressTotal,
+}
+
+// Catan has no fixed turn total; the required metrics union carries zero progress.
+struct CatanRoomMetrics {
   1: required i32 progressCurrent,
   2: required i32 progressTotal,
 }
@@ -128,6 +134,7 @@ union RoomMetrics {
   14: OnitamaRoomMetrics onitama,
   15: CantStopRoomMetrics cantstop,
   16: AzulRoomMetrics azul,
+  17: CatanRoomMetrics catan,
 }
 
 struct RoomInfo {
