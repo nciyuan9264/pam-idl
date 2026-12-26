@@ -106,6 +106,9 @@ struct AzulRoomData {
   16: optional string transitionDeadline,
   17: required map<string, room.RoomPlayer> players,
   18: required list<string> playerOrder,
+  // Live drafting only: predicted settlement if the round ended at this board.
+  // Committed scores stay in roundResults; older servers may omit this field.
+  19: optional map<string, AzulRoundResult> roundPreview,
 }
 
 struct AzulRoomView {
