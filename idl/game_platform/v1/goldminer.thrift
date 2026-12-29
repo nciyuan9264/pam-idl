@@ -8,6 +8,7 @@ struct GoldMinerRules {
  3: required list<i32> targets,
  4: required list<i32> cooperativeTargets,
  5: optional bool cooperativeSharedWallet,
+ 6: optional bool instantHooks,
 }
 struct GoldMinerSetup { 1: required string mode, 2: required GoldMinerRules rules }
 struct GoldMinerHook {
@@ -79,7 +80,7 @@ struct GoldMinerRoomData {
 }
 struct GoldMinerResult { 1: required list<string> winnerIDs, 2: required map<string,i32> ranks, 3: required map<string,i32> money, 4: required string reason }
 struct GoldMinerRoomView { 1: required string playerId, 2: required string ownerID, 3: required string visibility, 4: required GoldMinerRoomData roomData, 5: optional GoldMinerResult result }
-struct GoldMinerActionPayload { 1: required i32 round, 2: optional string item }
+struct GoldMinerActionPayload { 1: required i32 round, 2: optional string item, 3: optional double angle, 4: optional i64 aimAt }
 union GoldMinerCommandPayload {
  1: GoldMinerSetup configure,
  2: GoldMinerActionPayload drop,
