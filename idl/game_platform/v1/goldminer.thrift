@@ -7,6 +7,7 @@ struct GoldMinerRules {
  2: required i32 shopSeconds,
  3: required list<i32> targets,
  4: required list<i32> cooperativeTargets,
+ 5: optional bool cooperativeSharedWallet,
 }
 struct GoldMinerSetup { 1: required string mode, 2: required GoldMinerRules rules }
 struct GoldMinerHook {
