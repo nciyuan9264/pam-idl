@@ -4,6 +4,7 @@ namespace js pam.game.platform.v1
 include "sevenwonders.thrift"
 include "types.thrift"
 include "yahtzee.thrift"
+include "goldminer.thrift"
 include "acquire.thrift"
 include "splendor.thrift"
 include "yinsh.thrift"
@@ -168,6 +169,7 @@ union ReplaySnapshot {
   17: tickettoride.TicketToRideReplaySnapshot tickettoride,
   18: sevenwonders.SevenWondersReplaySnapshot sevenwonders,
   30: yahtzee.YahtzeeReplaySnapshot yahtzee,
+  32: goldminer.GoldMinerReplaySnapshot goldminer,
   31: carcassonne.CarcassonneReplaySnapshot carcassonne,
 }
 
