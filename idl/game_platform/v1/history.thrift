@@ -5,6 +5,7 @@ include "sevenwonders.thrift"
 include "types.thrift"
 include "yahtzee.thrift"
 include "goldminer.thrift"
+include "hunao.thrift"
 include "acquire.thrift"
 include "splendor.thrift"
 include "yinsh.thrift"
@@ -170,6 +171,7 @@ union ReplaySnapshot {
   18: sevenwonders.SevenWondersReplaySnapshot sevenwonders,
   30: yahtzee.YahtzeeReplaySnapshot yahtzee,
   32: goldminer.GoldMinerReplaySnapshot goldminer,
+  33: hunao.HunaoReplaySnapshot hunao,
   31: carcassonne.CarcassonneReplaySnapshot carcassonne,
 }
 

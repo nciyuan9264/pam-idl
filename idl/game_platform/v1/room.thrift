@@ -127,6 +127,8 @@ struct CarcassonneRoomMetrics {
   2: required i32 progressTotal,
 }
 
+struct HunaoRoomMetrics { 1: required i32 progressCurrent, 2: required i32 progressTotal }
+
 struct GoldMinerRoomMetrics { 1: required i32 progressCurrent, 2: required i32 progressTotal }
 
 union RoomMetrics {
@@ -151,6 +153,7 @@ union RoomMetrics {
   20: SevenWondersRoomMetrics sevenwonders,
   30: YahtzeeRoomMetrics yahtzee,
   32: GoldMinerRoomMetrics goldminer,
+  33: HunaoRoomMetrics hunao,
   31: CarcassonneRoomMetrics carcassonne,
 }
 

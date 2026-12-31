@@ -5,6 +5,7 @@ include "sevenwonders.thrift"
 include "types.thrift"
 include "yahtzee.thrift"
 include "goldminer.thrift"
+include "hunao.thrift"
 include "room.thrift"
 include "acquire.thrift"
 include "davinci.thrift"
@@ -76,6 +77,7 @@ union ClientCommandPayload {
   21: sevenwonders.SevenWondersCommandPayload sevenwonders,
   30: yahtzee.YahtzeeCommandPayload yahtzee,
   32: goldminer.GoldMinerCommandPayload goldminer,
+  33: hunao.HunaoCommandPayload hunao,
   31: carcassonne.CarcassonneCommandPayload carcassonne,
 }
 
@@ -90,6 +92,7 @@ struct ClientCommand {
 union MatchSetupView {
   1: warchest.WarChestMatchSetup warchest,
   2: goldminer.GoldMinerSetup goldminer,
+  3: hunao.HunaoSetup hunao,
 }
 
 struct MatchSync {
@@ -130,6 +133,7 @@ union RoomView {
   20: sevenwonders.SevenWondersRoomView sevenwonders,
   30: yahtzee.YahtzeeRoomView yahtzee,
   32: goldminer.GoldMinerRoomView goldminer,
+  33: hunao.HunaoRoomView hunao,
   31: carcassonne.CarcassonneRoomView carcassonne,
 }
 
