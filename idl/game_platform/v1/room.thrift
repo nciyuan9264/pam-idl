@@ -131,7 +131,10 @@ struct HunaoRoomMetrics { 1: required i32 progressCurrent, 2: required i32 progr
 
 struct GoldMinerRoomMetrics { 1: required i32 progressCurrent, 2: required i32 progressTotal }
 
+struct CascadiaRoomMetrics { 1: required i32 progressCurrent, 2: required i32 progressTotal }
+
 union RoomMetrics {
+  34: CascadiaRoomMetrics cascadia,
   1: AcquireRoomMetrics acquire,
   2: DavinciRoomMetrics davinci,
   3: SplendorRoomMetrics splendor,
