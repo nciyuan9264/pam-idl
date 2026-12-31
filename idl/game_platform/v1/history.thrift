@@ -3,6 +3,7 @@ namespace js pam.game.platform.v1
 
 include "sevenwonders.thrift"
 include "types.thrift"
+include "cascadia.thrift"
 include "yahtzee.thrift"
 include "goldminer.thrift"
 include "hunao.thrift"
@@ -152,6 +153,7 @@ struct LeaderboardEntry {
 }
 
 union ReplaySnapshot {
+  34: cascadia.CascadiaReplaySnapshot cascadia,
   1: acquire.AcquireReplaySnapshot acquire,
   2: splendor.SplendorReplaySnapshot splendor,
   3: yinsh.YinshReplaySnapshot yinsh,

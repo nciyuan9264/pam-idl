@@ -3,6 +3,7 @@ namespace js pam.game.platform.v1
 
 include "sevenwonders.thrift"
 include "types.thrift"
+include "cascadia.thrift"
 include "yahtzee.thrift"
 include "goldminer.thrift"
 include "hunao.thrift"
@@ -55,6 +56,7 @@ union CommonCommandPayload {
 }
 
 union ClientCommandPayload {
+  34: cascadia.CascadiaCommandPayload cascadia,
   1: CommonCommandPayload common,
   2: acquire.AcquireCommandPayload acquire,
   3: davinci.DavinciCommandPayload davinci,
@@ -90,6 +92,7 @@ struct ClientCommand {
 }
 
 union MatchSetupView {
+  4: cascadia.CascadiaSetup cascadia,
   1: warchest.WarChestMatchSetup warchest,
   2: goldminer.GoldMinerSetup goldminer,
   3: hunao.HunaoSetup hunao,
@@ -112,6 +115,7 @@ struct MatchSync {
 }
 
 union RoomView {
+  34: cascadia.CascadiaRoomView cascadia,
   1: acquire.AcquireRoomView acquire,
   2: davinci.DavinciRoomView davinci,
   3: splendor.SplendorRoomView splendor,
